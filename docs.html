@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>توثيق · حاسبة سماكة الزجاج وحمل الرياح — Eng Amer Karim</title>
+<meta name="description" content="صفحة التوثيق الكاملة لحاسبة الزجاج: السماكة المطلوبة من الإجهاد والانحراف، الإجهاد والانحراف الفعلي، ووزن اللوح — المعادلات والرموز والوحدات والمصادر وحدود الاستخدام ومثال محلول — Eng Amer Karim">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Zugag/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b1220;--card:#101b2d;--line:#1e2f47;--ink:#e9f0fb;--mut:#96a7c2;--gold:#ffd08a;--mint:#8ff0b8;--blue:#9fc7ff}
+body{margin:0;background:radial-gradient(1000px 520px at 85% -10%,#132340 0%,var(--bg) 60%);color:var(--ink);
+ font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.85}
+.wrap{max-width:940px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;background:rgba(9,16,29,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+.hd{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.brand{font-weight:800}
+.back{margin-inline-start:auto;color:#cfe0ff;text-decoration:none;background:#16233a;border:1px solid var(--line);
+ border-radius:999px;padding:6px 13px;font-size:.88rem}
+.back:hover{border-color:#33507d}
+h1{font-size:1.9rem;line-height:1.4;margin:26px 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+h2{font-size:1.22rem;margin:34px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:18px 0 4px;color:#cfe0ff}
+p{color:#c8d6ea}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+ul,ol{color:#c8d6ea;padding-inline-start:22px}
+li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid #1a2942;vertical-align:top}
+th{background:#0d1930;color:#b9c9e4;font-size:.84rem}
+tr:last-child td{border-bottom:none}
+code{background:#0b1626;border:1px solid #1d2f49;border-radius:6px;padding:1px 6px;font-size:.9em;color:#cfe6ff;direction:ltr;unicode-bidi:isolate}
+.eq{background:#0b1626;border:1px solid #1d2f49;border-inline-start:3px solid var(--blue);border-radius:10px;
+ padding:9px 12px;margin:8px 0;direction:ltr;text-align:left;font-family:"Consolas","Courier New",monospace;
+ font-size:.92rem;color:#d8ecff;overflow-x:auto}
+.eq b{color:var(--gold)}
+.note{background:#0b1a2c;border:1px solid #1e3350;border-inline-start:3px solid var(--mint);border-radius:10px;padding:11px 14px;color:#c8d8ef;font-size:.92rem}
+.warn{background:#241a0d;border-color:#5a3f1c;border-inline-start-color:#ffb86b;color:#ffd9a8}
+.num{direction:ltr;display:inline-block}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 34px;color:var(--mut);font-size:.88rem}
+footer a{color:#a9c4ea;text-decoration:none;margin-inline-end:12px}
+footer a:hover{color:#e8f0ff}
+@media(max-width:600px){h1{font-size:1.45rem}.eq{font-size:.84rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <div class="brand">Eng Amer Karim</div>
+    <a class="back" href="index.html">← رجوع للحاسبة</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <h1>توثيق — حاسبة سماكة الزجاج وحمل الرياح</h1>
+  <p class="sub">كل رقم في الحاسبة مكتوب هنا بمعادلته ورمز كل متغير ووحدته، مع حدود الاستخدام ومثال محلول بالأرقام. الصفحة دي مرجع الحساب نفسه، مش شرح تسويقي.</p>
+
+  <h2>الفكرة في سطرين</h2>
+  <p>لوح زجاج مستطيل مسنود على أربع حواف بيتعرّض لضغط رياح منتظم. الحاسبة بتجيب السماكة المطلوبة من شرطين مع بعض: الإجهاد اللي في الزجاج ما يعدّي المسموح، والانحراف في النص ما يعدّي الحد، وتاخد أكبر سماكة من الاتنين وتقرّبها لفوق لأقرب سماكة قياسية، وبعدين تطلع الإجهاد والانحراف الفعلي ووزن اللوح.</p>
+
+  <h2>١. الرموز والوحدات</h2>
+  <div class="card">
+  <table>
+    <thead><tr><th>الرمز</th><th>المعنى</th><th>الوحدة</th></tr></thead>
+    <tbody>
+      <tr><td><code>W</code> / <code>H</code></td><td>عرض وارتفاع اللوح</td><td>م <span class="num">(m)</span></td></tr>
+      <tr><td><code>q</code></td><td>ضغط الرياح على اللوح</td><td>كيلوباسكال <span class="num">(kPa)</span></td></tr>
+      <tr><td><code>a</code> / <code>b</code></td><td>البُعد الأكبر / البُعد الأصغر للوح</td><td>م <span class="num">(m)</span></td></tr>
+      <tr><td><code>r</code></td><td>نسبة الأبعاد = <code>a / b</code></td><td>عدد</td></tr>
+      <tr><td><code>β</code></td><td>معامل عزم الانحناء حسب نسبة الأبعاد</td><td>عدد</td></tr>
+      <tr><td><code>α</code></td><td>معامل الانحراف حسب نسبة الأبعاد</td><td>عدد</td></tr>
+      <tr><td><code>σ</code></td><td>الإجهاد في الزجاج</td><td>ميجاباسكال <span class="num">(MPa)</span></td></tr>
+      <tr><td><code>σ_allow</code></td><td>الإجهاد المسموح لنوع الزجاج</td><td>ميجاباسكال <span class="num">(MPa)</span></td></tr>
+      <tr><td><code>E</code></td><td>معامل مرونة الزجاج</td><td><span class="num">70 GPa = 70,000,000 kPa</span></td></tr>
+      <tr><td><code>t</code></td><td>سُمك الزجاج</td><td>مم <span class="num">(mm)</span> — وفي المعادلات بالمتر</td></tr>
+      <tr><td><code>w</code></td><td>أقصى انحراف في نص اللوح</td><td>مم <span class="num">(mm)</span></td></tr>
+      <tr><td><code>w_limit</code></td><td>الحد المسموح للانحراف</td><td>مم <span class="num">(mm)</span></td></tr>
+      <tr><td><code>div</code></td><td>مقام حد الانحراف (البُعد الأصغر ÷ div)</td><td>عدد</td></tr>
+      <tr><td><code>A</code></td><td>مساحة اللوح</td><td>م² <span class="num">(m²)</span></td></tr>
+      <tr><td><code>ρ</code></td><td>كثافة الزجاج</td><td><span class="num">2500 kg/m³</span></td></tr>
+      <tr><td><code>Wt</code></td><td>وزن اللوح</td><td>كجم <span class="num">(kg)</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>٢. المعادلات خطوة بخطوة</h2>
+
+  <h3>الخطوة ١ — نسبة الأبعاد ومعاملاتها</h3>
+  <div class="eq">r = a / b</div>
+  <div class="eq">β = 0.28  (r ≤ 1.5)   |   β = 0.36  (r ≥ 2.5)   |   β = 0.28 + (r − 1.5) × 0.08  (بينهم)</div>
+  <div class="eq">α = 0.10</div>
+  <p>معاملات نظرية الصفائح للوح مستطيل مسنود على أربع حواف وتحت حمل منتظم: بتزيد لما اللوح يبقى أطول (نسبة أبعاد أكبر) لأن الحمل بيتجمّع في الاتجاه القصير. القيم هنا تقريبية ومقحومة (interpolated) بين طرفين شائعين.</p>
+
+  <h3>الخطوة ٢ — السماكة المطلوبة من الإجهاد</h3>
+  <div class="eq">σ = β × q × b² / t²   (بوحدات kPa، و t بالمتر)</div>
+  <div class="eq">t_stress = √( β × q × b² / (σ_allow × 1000) )</div>
+  <p>من معادلة إجهاد الانحناء للوح: الإجهاد بيتناسب مع الحمل ومربع البُعد الأصغر، وبيقل مع مربع السماكة. الـ 1000 بتحوّل <code>σ_allow</code> من ميجا إلى كيلوباسكال عشان تبقى مع <code>q</code> بنفس الوحدة. الناتج بالمتر.</p>
+
+  <h3>الخطوة ٣ — السماكة المطلوبة من الانحراف</h3>
+  <div class="eq">w = α × q × b⁴ / (E × t³)</div>
+  <div class="eq">w_limit = b / div</div>
+  <div class="eq">t_defl = ∛( α × q × b⁴ / (E × w_limit) )</div>
+  <p>الانحراف بيتناسب مع الحمل وأُس رابع للبُعد الأصغر، وبيقل مع أُس تالت للسماكة — عشان كده السماكة الرقيقة بتنهار انحراف بسرعة. الحد المسموح شائع ككسر من البحر: b ÷ ١٧٥ (المعتاد)، ÷ ١٢٠ (أكثر صرامة)، ÷ ٢٥٠ (أخف).</p>
+
+  <h3>الخطوة ٤ — السماكة النهائية</h3>
+  <div class="eq">t_req = max( t_stress , t_defl )</div>
+  <div class="eq">t = أصغر سماكة قياسية ≥ t_req   من [4, 5, 6, 8, 10, 12, 15, 19, 25] mm</div>
+  <p>بناخد الأكبر من الشرطين، وبعدين نقرّب لفوق لأقرب سماكة بتتوجد في السوق — مش بنقول ٧٫٠٢ مم لأنها مش موجودة.</p>
+
+  <h3>الخطوة ٥ — التحقق والوزن</h3>
+  <div class="eq">σ_actual = β × q × b² / t² ÷ 1000   (MPa)</div>
+  <div class="eq">w_actual = α × q × b⁴ / (E × t³) × 1000   (mm)</div>
+  <div class="eq">Wt = W × H × t × 2500   (كجم، و t بالمتر)</div>
+  <p>بعد ما نختار السماكة القياسية بنعيد حساب الإجهاد والانحراف بيها، عشان اللي يظهر في النتيجة هو الفعلي مش المطلوب. ووزن اللوح = الحجم × كثافة الزجاج (٢٥٠٠ كجم/م³).</p>
+
+  <h2>٣. مثال محلول بالأرقام</h2>
+  <div class="card">
+    <p>لوح <span class="num">1.2 m</span> × <span class="num">1.5 m</span>، ضغط رياح <span class="num">0.8 kPa</span>، زجاج عادي (مسموح <span class="num">23 MPa</span>)، حد انحراف ÷١٧٥:</p>
+    <ul>
+      <li>البُعد الأصغر <span class="num">b = 1.2 m</span>، الأكبر <span class="num">a = 1.5 m</span>، يبقى <span class="num">r = 1.25</span> → <span class="num">β = 0.28</span>.</li>
+      <li>من الإجهاد: <span class="num">t_stress = √(0.28 × 0.8 × 1.44 ÷ 23000) = 0.00374 m = 3.74 mm</span>.</li>
+      <li>حد الانحراف: <span class="num">w_limit = 1.2 ÷ 175 = 0.00686 m = 6.86 mm</span>.</li>
+      <li>من الانحراف: <span class="num">t_defl = ∛(0.10 × 0.8 × 2.0736 ÷ (70,000,000 × 0.00686)) = 0.00702 m = 7.02 mm</span>.</li>
+      <li>الحاكم: <b>الانحراف</b> (٧٫٠٢ أكبر من ٣٫٧٤) → أقرب سماكة قياسية <b><span class="num">8 mm</span></b>.</li>
+      <li>التحقق: <span class="num">σ = 0.28 × 0.8 × 1.44 ÷ 0.008² ÷ 1000 = 5.04 MPa</span> (من ٢٣) — <span class="num">w = 4.63 mm</span> (من ٦٫٨٦) ✓</li>
+      <li>الوزن: <span class="num">1.2 × 1.5 × 0.008 × 2500 = 36.0 kg</span>.</li>
+    </ul>
+  </div>
+
+  <h2>٤. المصادر</h2>
+  <div class="card">
+    <ul>
+      <li><b>معاملات الصفائح β و α:</b> من نظرية الصفائح الرقيقة للوح مستطيل مسنود على أربع حواف وتحت حمل منتظم (Timoshenko &amp; Woinowsky-Krieger, <i>Theory of Plates and Shells</i>). القيم المستخدمة هنا (٠٫٢٨ و٠٫٣٦ و٠٫١٠) تقريبية للاستخدام السريع ومقحومة خطيًا بين الطرفين.</li>
+      <li><b>الإجهاد المسموح:</b> <span class="num">23 MPa</span> للزجاج العادي والملصّق (annealed/laminated) و<span class="num">70 MPa</span> للمقسّى (tempered) — قيم إرشادية شائعة في تصميم الزجاج المعماري، بتقل ٢٥٪ لو الحواف خام/غير مصقولة.</li>
+      <li><b>معامل المرونة:</b> <span class="num">70 GPa</span> للزجاج السيليكي — قيمة قياسية.</li>
+      <li><b>الكثافة:</b> <span class="num">2500 kg/m³</span> — يعني لوح ١ م² بسُمك ١ مم وزنه ٢٫٥ كجم.</li>
+      <li><b>حد الانحراف ÷١٧٥:</b> ممارسة شائعة في تصميم الزجاج المعماري (كسر من البحر)؛ ÷١٢٠ للاستخدامات الأكثر صرامة.</li>
+    </ul>
+    <div class="note warn">بصراحة: المعاملات β و α والإجهادات المسموحة وحد الانحراف هي أرقام <b>تقديرية</b> شائعة للحصر المبدئي، <b>مش منقولة برقم بند أو جدول محدد</b> من كود. الصفحة دي مش تصميم إنشائي للزجاج ولا بديل عن حساب معتمد (ASTM E1300 أو الكود المحلي) ولا عن شهادة مُصنّع.</div>
+  </div>
+
+  <h2>٥. حدود الاستخدام — إمتى النتيجة مش دقيقة</h2>
+  <div class="card">
+    <ul>
+      <li><b>لوح مسنود على أربع حواف بحمل منتظم.</b> الأحمال المركزة (شخص بيتسند، صدمة، جسم واقع) مش محسوبة.</li>
+      <li><b>حمل ساكن بس.</b> مفيش حساب للزحف تحت حمل طويل الأمد، ولا لإجهادات الحرارة (الفرق بين نص اللوح وإطاره).</li>
+      <li><b>الزجاج العادي والملصّق مش آمن للكسر المفاجئ.</b> أي استخدام فيه خطر على الناس (درابزين، واجهة فوق ممر، شباك دور عالي) لازم زجاج مقسّى أو ملصّق أمان — الحاسبة بتنبّه لكنها مش بتاخد القرار.</li>
+      <li><b>ضغط الرياح نفسه مش محسوب هنا.</b> المدخل <code>q</code> هو الضغط النهائي؛ حساب الرياح (سرعة، ارتفاع، انكشاف، معاملات شكل) خطوة قبله.</li>
+      <li><b>الإطار والتثبيت مش محسوبين.</b> المسافة بين البراويطة وسمك الإطار وتفاصيل الحواف بتأثر جامد، ومش داخلة هنا.</li>
+    </ul>
+  </div>
+
+  <h2>٦. حدود الإدخال</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>المدخل</th><th>المدى</th><th>لو خرجت عن المدى</th></tr></thead>
+      <tbody>
+        <tr><td>العرض <code>W</code></td><td><span class="num">0.3 – 3.5 m</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>الارتفاع <code>H</code></td><td><span class="num">0.3 – 4.5 m</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>ضغط الرياح <code>q</code></td><td><span class="num">0.2 – 3.0 kPa</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>خانة فاضية أو نص</td><td>—</td><td>بترجع للقيمة الافتراضية بدل NaN</td></tr>
+      </tbody>
+    </table>
+    <p>كل الحدود دي مطبّقة في <code>clampVal()</code>: القيمة بتتقص، والخانة والشريط بيتصلّحوا قدام المستخدم، ومفيش حالة بتطلّع NaN أو بتعلّق الحساب.</p>
+  </div>
+
+  <div class="foot">Eng Amer Karim — حاسبة سماكة الزجاج وحمل الرياح · <a href="index.html">الحاسبة</a></div>
+</div>
+</body>
+</html>
